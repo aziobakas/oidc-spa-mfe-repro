@@ -1,0 +1,25 @@
+{
+  "name": "react-remote",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "rsbuild dev"
+  },
+  "dependencies": {
+    "@module-federation/bridge-react": "2.2.1",
+    "oidc-spa": "10.2.0",
+    "react-router-dom": "6.30.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@module-federation/enhanced": "2.2.1",
+    "@module-federation/rsbuild-plugin": "2.2.1",
+    "@rsbuild/core": "1.7.3",
+    "@rsbuild/plugin-react": "1.4.6",
+    "@types/react": "19.2.0",
+    "@types/react-dom": "19.2.0",
+    "typescript": "5.9.3",
+    "webpack": "5.105.4"
+  }
+}

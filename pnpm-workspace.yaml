@@ -1,0 +1,4 @@
+packages:
+  - host
+  - react-remote
+  - angular-remote

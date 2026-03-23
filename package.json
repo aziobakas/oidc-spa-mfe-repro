@@ -1,0 +1,10 @@
+{
+  "name": "oidc-spa-mfe-repro",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev"
+  },
+  "devDependencies": {
+    "dotenv": "^17.3.1"
+  }
+}

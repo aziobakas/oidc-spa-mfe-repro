@@ -1,0 +1,22 @@
+{
+  "name": "host",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "rsbuild dev"
+  },
+  "dependencies": {
+    "@module-federation/bridge-react": "2.2.1",
+    "react": "17.0.2",
+    "react-dom": "17.0.2"
+  },
+  "devDependencies": {
+    "@module-federation/enhanced": "2.2.1",
+    "@module-federation/rsbuild-plugin": "2.2.1",
+    "@rsbuild/core": "1.7.3",
+    "@rsbuild/plugin-react": "1.4.6",
+    "@types/react": "17.0.89",
+    "@types/react-dom": "17.0.26",
+    "typescript": "5.9.3"
+  }
+}
